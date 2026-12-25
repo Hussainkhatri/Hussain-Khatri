@@ -10,3 +10,4 @@ Waypoint strips away the hiring theater between hungry student builders and fast
 • Real leverage for students: Skip the 500-applicant black hole. Answer six focused questions, get matched directly with founders, and leave with real production work.
 • Curated, zero noise: Every role and student profile is reviewed manually. Built end-to-end with React, TypeScript, Flask, and automated lead pipelines.
 Live: waypoint-vrci.onrender.com · Reach out: desk.waypoint@gmail.com
+https://hussainkhatri.github.io
